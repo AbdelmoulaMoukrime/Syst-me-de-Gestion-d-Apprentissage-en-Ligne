@@ -18,6 +18,12 @@ public class Cours {
     @JoinColumn(name = "createur_id")
     private Utilisateur createur;
 
+   
+    private List<SupportPedagogique> supports;
+
+
+    
+
     // --- Getters & Setters ---
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
